@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initStickyMobileCta();
   initWaveformVisualizer();
   initArticlesGrid();
+  initReferralCalculator();
 });
 
 // ==========================================================================
@@ -435,4 +436,42 @@ function initArticlesGrid() {
         </div>
       </a>
     `).join('');
+}
+
+// ==========================================================================
+// 9. Gamified Referral Calculator
+// ==========================================================================
+function initReferralCalculator() {
+  const slider = document.getElementById('refFriendsSlider');
+  const badge = document.getElementById('refFriendsBadge');
+  const resGen = document.getElementById('refResGenerations');
+  const resMoney = document.getElementById('refResMoney');
+  const resFriends = document.getElementById('refResFriends');
+
+  if (!slider) return;
+
+  function formatPlural(n, one, two, five) {
+    const t = Math.abs(n) % 100;
+    const n1 = t % 10;
+    if (t > 10 && t < 20) return five;
+    if (n1 > 1 && n1 < 5) return two;
+    if (n1 === 1) return one;
+    return five;
+  }
+
+  function update() {
+    const val = parseInt(slider.value, 10) || 1;
+    const friendsText = `${val} ${formatPlural(val, 'друг', 'друга', 'друзей')}`;
+    const generations = val * 5;
+    // 20 generations cost 49 ₽ (~2.45 ₽ per generation)
+    const money = Math.round(generations * 2.45);
+
+    if (badge) badge.textContent = friendsText;
+    if (resGen) resGen.textContent = `+${generations}`;
+    if (resMoney) resMoney.textContent = `~${money} ₽`;
+    if (resFriends) resFriends.textContent = `${val} ${formatPlural(val, 'человек', 'человека', 'человек')}`;
+  }
+
+  slider.addEventListener('input', update);
+  update();
 }
