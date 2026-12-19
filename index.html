@@ -40,7 +40,7 @@
   <link rel="preload" as="image" href="assets/logo.webp">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 
   <!-- Schema.org Microdata for AI Search Engines & Google Rich Snippets -->
   <script type="application/ld+json">
@@ -291,455 +291,276 @@
     </div>
   </section>
 
-  <!-- Interactive Voice Showcase & Demo Player -->
-  <section id="voices" class="section">
+  <!-- Interactive Voice Demo Studio -->
+  <section id="voices" class="section demo-section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag gradient-text">Интерактивный плеер</span>
-        <h2 class="section-title">Каталог из 18 уникальных голосов</h2>
-        <p class="section-desc">Нажмите на карточку любого голоса, чтобы послушать живую симуляцию тембра прямо в браузере</p>
+        <span class="section-tag gradient-text">Интерактивное демо</span>
+        <h2 class="section-title">Послушайте, как меняется голос</h2>
+        <p class="section-desc">Выберите исходный голос, включите «Оригинал» и переключайтесь на любой пресет прямо во время воспроизведения — звук переключится с того же момента</p>
       </div>
 
-      <!-- Filter Tabs -->
-      <div class="tabs-container">
-        <button class="tab-btn active" data-filter="all">Все голоса (18)</button>
-        <button class="tab-btn" data-filter="female">🌸 Женские (5)</button>
-        <button class="tab-btn" data-filter="male">🧔 Мужские (5)</button>
-        <button class="tab-btn" data-filter="character">🧒 Персонажи</button>
-        <button class="tab-btn" data-filter="effects">⚡ Спецэффекты</button>
-      </div>
-
-      <!-- Voices Showcase Wrapper with Collapsible / Expand -->
-      <div class="voices-showcase-wrapper">
-        <!-- Preset Grid -->
-        <div class="preset-grid">
-          
-          <!-- Top Featured Voices (3 Female + 3 Male) -->
-          <div class="preset-card" data-preset="girl_alisa" data-category="female">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🌸</div>
-                <div class="preset-meta">
-                  <h4>Алиса</h4>
-                  <span class="preset-category-tag gradient-text-magenta">Женский сопрано</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Нежный, чистый и гармоничный женский голос. Идеальный баланс натуральности без писклявости.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Алису">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="girl_eva" data-category="female">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🌙</div>
-                <div class="preset-meta">
-                  <h4>Ева</h4>
-                  <span class="preset-category-tag gradient-text-magenta">Шелковый софт</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Мягкий шелковистый голос с легким интимным объемом и кристальной пространственной реверберацией.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Еву">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="girl_victoria" data-category="female">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🍷</div>
-                <div class="preset-meta">
-                  <h4>Виктория</h4>
-                  <span class="preset-category-tag gradient-text-magenta">Бархатный альт</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Чувственный, глубокий и зрелый женский альт с теплыми 400 Гц. Звучит солидно и роскошно.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Викторию">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="man_maxim" data-category="male">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🎙️</div>
-                <div class="preset-meta">
-                  <h4>Максим</h4>
-                  <span class="preset-category-tag gradient-text-cyan">Дикторский баритон</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Солидный, уверенный мужской баритон. Идеален для голосовых подкастов, радио и авторитетного тона.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Максима">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="man_artem" data-category="male">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🦁</div>
-                <div class="preset-meta">
-                  <h4>Артём</h4>
-                  <span class="preset-category-tag gradient-text-cyan">Брутальный бас</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Глубокий, мужественный и плотный низкий тембр с компрессией и бархатными грудными обертонами.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Артёма">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="man_dmitry" data-category="male">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">⚡</div>
-                <div class="preset-meta">
-                  <h4>Дмитрий</h4>
-                  <span class="preset-category-tag gradient-text-cyan">Молодой тенор</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Энергичный, живой и харизматичный парень. Звучит легко, динамично и современно.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Дмитрия">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Other Female Voices -->
-          <div class="preset-card" data-preset="girl_mia" data-category="female">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🍓</div>
-                <div class="preset-meta">
-                  <h4>Мия</h4>
-                  <span class="preset-category-tag gradient-text-magenta">Молодая звонкая</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Игривая, милая и звонкая молодая девушка с легким аниме-вайбом и яркими высокими формантами.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Мию">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="girl_kira" data-category="female">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">⚡</div>
-                <div class="preset-meta">
-                  <h4>Кира</h4>
-                  <span class="preset-category-tag gradient-text-magenta">Энергичный меццо</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Уверенная, энергичная и деловая девушка с четкой дикцией и акцентированным презенсом.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Киру">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Other Male Voices -->
-          <div class="preset-card" data-preset="man_mark" data-category="male">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">☕</div>
-                <div class="preset-meta">
-                  <h4>Марк</h4>
-                  <span class="preset-category-tag gradient-text-cyan">Бархатный софт</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Спокойный, мягкий и доверительный тон. Прекрасно подходит для медитаций, аудиокниг и ASMR.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Марка">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="man_viktor" data-category="male">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🎬</div>
-                <div class="preset-meta">
-                  <h4>Виктор</h4>
-                  <span class="preset-category-tag gradient-text-cyan">Кинотрейлер</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Кинематографичный эпический бас с суб-низами, как в озвучке голливудских блокбастеров.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Виктора">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Characters & Effects -->
-          <div class="preset-card" data-preset="child" data-category="character">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🧒</div>
-                <div class="preset-meta">
-                  <h4>Ребёнок</h4>
-                  <span class="preset-category-tag">Персонаж</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Звонкий и весёлый детский голос с характерным укороченным речевым трактом.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Ребёнка">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="chipmunk" data-category="character">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🦹</div>
-                <div class="preset-meta">
-                  <h4>Бурундук / Гелий</h4>
-                  <span class="preset-category-tag">Пранк</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Уморительный писклявый мультяшный голос, как после глубокого вдоха гелия из шарика.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Бурундука">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="robot" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🤖</div>
-                <div class="preset-meta">
-                  <h4>Робот / Киборг</h4>
-                  <span class="preset-category-tag">Sci-Fi</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Механический металлический кибернетический голос с фленджером, модуляцией и хорусом.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Робота">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="monster" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">👻</div>
-                <div class="preset-meta">
-                  <h4>Монстр / Демон</h4>
-                  <span class="preset-category-tag">Horror</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Зловещий демонический рык из глубин преисподней с инфернальным эхом и басами.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Монстра">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="radio" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">📻</div>
-                <div class="preset-meta">
-                  <h4>Рация спецназа</h4>
-                  <span class="preset-category-tag">Милитари</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Аутентичный звук переговоров по армейской рации с полосовым фильтром и помехами эфира.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Рацию">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="alien" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">👽</div>
-                <div class="preset-meta">
-                  <h4>Пришелец</h4>
-                  <span class="preset-category-tag">Космос</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Неземной вибрирующий голос с космической реверберацией и глубоким вибрато.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Пришельца">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="speed" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">⚡</div>
-                <div class="preset-meta">
-                  <h4>Ускорение x1.3</h4>
-                  <span class="preset-category-tag">Темп</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Энергичная быстрая речь без изменения тональности и высоты вашего голоса.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Ускорение">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preset-card" data-preset="slowed_reverb" data-category="effects">
-            <div class="preset-top">
-              <div class="preset-avatar-name">
-                <div class="preset-emoji-badge">🐌</div>
-                <div class="preset-meta">
-                  <h4>Slowed + Reverb</h4>
-                  <span class="preset-category-tag">Вайб</span>
-                </div>
-              </div>
-            </div>
-            <p class="preset-desc">Замедленный атмосферный лоуфай-звук с мечтательным длинным эхом.</p>
-            <div class="preset-audio-control">
-              <button class="play-demo-btn" aria-label="Слушать Slowed">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-              </button>
-              <div class="soundwave-bars">
-                <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Gradient Fade Overlay when collapsed -->
-        <div id="voicesGridFade" class="voices-grid-fade"></div>
-
-        <!-- Expand / Collapse Action Button -->
-        <div id="voicesExpandWrapper" class="voices-expand-wrapper">
-          <button id="toggleVoicesBtn" class="voices-expand-btn" aria-expanded="false">
-            <span class="expand-btn-text">🎧 Показать все 18 голосов и эффектов</span>
-            <span class="expand-btn-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      <div class="demo-studio">
+        <!-- Step 1: Source Voice Scenario Tabs -->
+        <div class="demo-source-tabs" role="tablist" aria-label="Выбор исходного голоса">
+          <button type="button" class="demo-source-tab active" role="tab" aria-selected="true" data-source="male">
+            <span class="demo-source-icon">👨</span>
+            <span class="demo-source-text">
+              <span class="demo-source-title">Мужской голос → Женские и эффекты</span>
+              <span class="demo-source-sub">Оригинал мужчины + 5 женских и 8 шуточных пресетов</span>
+            </span>
+          </button>
+          <button type="button" class="demo-source-tab" role="tab" aria-selected="false" data-source="female">
+            <span class="demo-source-icon">👩</span>
+            <span class="demo-source-text">
+              <span class="demo-source-title">Женский голос → Мужские голоса</span>
+              <span class="demo-source-sub">Оригинал женщины + 5 мужских пресетов</span>
             </span>
           </button>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Interactive Comparison Widget -->
-  <section id="compare" class="section" style="padding-top: 0;">
-    <div class="container">
-      <div class="comparison-container">
-        <div class="comparison-info">
-          <span class="section-tag gradient-text-cyan">Сравнение звука в реальном времени</span>
-          <h3>Почувствуйте разницу: Исходный голос vs Пресет «Алиса»</h3>
-          <p>
-            Переключайте режим прослушивания, чтобы моментально оценить, как мужской голос естественным образом трансформируется в женский без искажений и цифрового шума.
-          </p>
+        <!-- Step 2: Unified Live A/B Player Bar -->
+        <div id="compare" class="demo-player-bar">
+          <div class="demo-player-top">
+            <button type="button" id="demoPlayBtn" class="demo-main-play-btn" aria-label="Воспроизвести или поставить на паузу">
+              <svg class="icon-play" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+              <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="display: none;"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>
+            </button>
 
-          <div class="comparison-toggle-box">
-            <button class="toggle-switch-btn active" data-target="original">👤 Мужской (Оригинал)</button>
-            <button class="toggle-switch-btn" data-target="girl_alisa">🌸 Женский (Алиса)</button>
+            <div class="demo-ab-switch" role="group" aria-label="Переключение Оригинал и Пресет">
+              <button type="button" id="demoBtnOriginal" class="demo-ab-btn" data-mode="original">
+                <span class="demo-ab-badge">ДО</span>
+                <span id="demoOriginalLabel">👨 Оригинал</span>
+              </button>
+              <span class="demo-ab-arrow" aria-hidden="true">⇄</span>
+              <button type="button" id="demoBtnPreset" class="demo-ab-btn active" data-mode="preset">
+                <span class="demo-ab-badge demo-ab-badge-after">ПОСЛЕ</span>
+                <span id="demoPresetLabel">🌸 Алиса</span>
+              </button>
+            </div>
+
+            <div class="demo-now-info">
+              <div id="demoNowTitle" class="demo-now-title">🌸 Алиса · Женский сопрано</div>
+              <div id="demoNowDesc" class="demo-now-desc">Нежный, чистый и гармоничный женский голос без писклявости</div>
+            </div>
           </div>
 
-          <a href="https://t.me/VoicePresetBot?start=landing" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-            <span>Попробовать со своим голосом в Telegram 🚀</span>
-          </a>
+          <div class="demo-waveform-row">
+            <div id="demoWaveformWrap" class="demo-waveform-wrap" title="Нажмите, чтобы перемотать">
+              <canvas id="waveformCanvas"></canvas>
+              <div id="demoProgressOverlay" class="demo-progress-overlay"></div>
+              <div id="demoProgressHead" class="demo-progress-head"></div>
+            </div>
+            <div id="demoTimeDisplay" class="demo-time-display">0:00 / 0:10</div>
+          </div>
         </div>
 
-        <div class="visualizer-canvas-box">
-          <canvas id="waveformCanvas"></canvas>
-          <span class="visualizer-caption">
-            Живая визуализация частотного спектра речи (FFT Waveform)
-          </span>
+        <!-- Step 3: Compact Preset Pickers by Scenario -->
+        <div class="demo-presets-stage">
+
+          <!-- Scenario 1: Male -> Female + Fun/Effects -->
+          <div class="demo-panel active" data-panel="male">
+            <div class="demo-group">
+              <div class="demo-group-header">
+                <span class="demo-group-title">🌸 Женские голоса</span>
+                <span class="demo-group-hint">Из мужского голоса в естественный женский</span>
+              </div>
+              <div class="demo-preset-grid">
+                <button type="button" class="demo-preset-chip is-selected" data-preset="girl_alisa" data-source="male">
+                  <span class="demo-chip-emoji">🌸</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Алиса</span>
+                    <span class="demo-chip-tag">Нежный сопрано</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="girl_eva" data-source="male">
+                  <span class="demo-chip-emoji">🌙</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Ева</span>
+                    <span class="demo-chip-tag">Шёлковый софт</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="girl_victoria" data-source="male">
+                  <span class="demo-chip-emoji">🍷</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Виктория</span>
+                    <span class="demo-chip-tag">Бархатный альт</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="girl_mia" data-source="male">
+                  <span class="demo-chip-emoji">🍓</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Мия</span>
+                    <span class="demo-chip-tag">Молодая звонкая</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="girl_kira" data-source="male">
+                  <span class="demo-chip-emoji">⚡</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Кира</span>
+                    <span class="demo-chip-tag">Деловой меццо</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="demo-group">
+              <div class="demo-group-header">
+                <span class="demo-group-title">🎭 Шуточные и спецэффекты</span>
+                <span class="demo-group-hint">Персонажи, пранки и эффекты на том же мужском голосе</span>
+              </div>
+              <div class="demo-preset-grid">
+                <button type="button" class="demo-preset-chip" data-preset="child" data-source="male">
+                  <span class="demo-chip-emoji">🧒</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Ребёнок</span>
+                    <span class="demo-chip-tag">Весёлый детский</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="chipmunk" data-source="male">
+                  <span class="demo-chip-emoji">🦹</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Бурундук / Гелий</span>
+                    <span class="demo-chip-tag">Мультяшный пранк</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="robot" data-source="male">
+                  <span class="demo-chip-emoji">🤖</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Робот / Киборг</span>
+                    <span class="demo-chip-tag">Металлический</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="monster" data-source="male">
+                  <span class="demo-chip-emoji">👻</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Монстр / Демон</span>
+                    <span class="demo-chip-tag">Зловещий рык</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="radio" data-source="male">
+                  <span class="demo-chip-emoji">📻</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Рация спецназа</span>
+                    <span class="demo-chip-tag">Эффект эфира</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="alien" data-source="male">
+                  <span class="demo-chip-emoji">👽</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Пришелец</span>
+                    <span class="demo-chip-tag">Космический</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="speed" data-source="male">
+                  <span class="demo-chip-emoji">⚡</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Ускорение x1.3</span>
+                    <span class="demo-chip-tag">Быстрая речь</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="slowed_reverb" data-source="male">
+                  <span class="demo-chip-emoji">🐌</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Slowed + Reverb</span>
+                    <span class="demo-chip-tag">Замедленный с эхом</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scenario 2: Female -> Male -->
+          <div class="demo-panel" data-panel="female" hidden>
+            <div class="demo-group">
+              <div class="demo-group-header">
+                <span class="demo-group-title">🧔 Мужские голоса</span>
+                <span class="demo-group-hint">Из женского голоса в глубокий натуральный мужской</span>
+              </div>
+              <div class="demo-preset-grid">
+                <button type="button" class="demo-preset-chip is-selected" data-preset="man_maxim" data-source="female">
+                  <span class="demo-chip-emoji">🎙️</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Максим</span>
+                    <span class="demo-chip-tag">Дикторский баритон</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="man_artem" data-source="female">
+                  <span class="demo-chip-emoji">🦁</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Артём</span>
+                    <span class="demo-chip-tag">Брутальный бас</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="man_dmitry" data-source="female">
+                  <span class="demo-chip-emoji">⚡</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Дмитрий</span>
+                    <span class="demo-chip-tag">Молодой тенор</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="man_mark" data-source="female">
+                  <span class="demo-chip-emoji">☕</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Марк</span>
+                    <span class="demo-chip-tag">Бархатный софт</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+
+                <button type="button" class="demo-preset-chip" data-preset="man_viktor" data-source="female">
+                  <span class="demo-chip-emoji">🎬</span>
+                  <span class="demo-chip-info">
+                    <span class="demo-chip-name">Виктор</span>
+                    <span class="demo-chip-tag">Кинотрейлер</span>
+                  </span>
+                  <span class="demo-chip-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Studio Footer CTA -->
+        <div class="demo-studio-footer">
+          <div class="demo-footer-note">
+            <span>🎛️</span>
+            <span>Все примеры обработаны реальным алгоритмом бота (Praat PSOLA + FFmpeg DSP) без ручной доработки</span>
+          </div>
+          <a href="https://t.me/VoicePresetBot?start=landing" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <span>Попробовать со своим голосом 🚀</span>
+          </a>
         </div>
       </div>
     </div>
@@ -1478,6 +1299,6 @@
   </div>
 
   <script src="articles-data.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
