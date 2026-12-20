@@ -540,11 +540,17 @@ function initWaveformVisualizer() {
 
   function resizeCanvas() {
     if (!canvas.parentElement) return;
-    canvas.width = canvas.parentElement.clientWidth;
-    canvas.height = canvas.parentElement.clientHeight || 64;
+    const rect = canvas.parentElement.getBoundingClientRect();
+    const nextW = Math.max(1, Math.floor(rect.width));
+    const nextH = Math.max(1, Math.floor(rect.height || 64));
+    if (canvas.width !== nextW) canvas.width = nextW;
+    if (canvas.height !== nextH) canvas.height = nextH;
   }
   resizeCanvas();
   window.addEventListener('resize', resizeCanvas);
+  if (typeof ResizeObserver !== 'undefined' && canvas.parentElement) {
+    new ResizeObserver(resizeCanvas).observe(canvas.parentElement);
+  }
 
   let phase = 0;
   const dataArray = new Uint8Array(32);
